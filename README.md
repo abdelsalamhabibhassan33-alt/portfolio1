@@ -1,0 +1,3 @@
+i asked AI to explain me what is a GPA calculator and some Examples.
+i took an outside link for the icons like eg:phone,github ect...
+i did not modifie anything from what i did.
